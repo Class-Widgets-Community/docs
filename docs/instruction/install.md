@@ -18,7 +18,7 @@ title: 安装
 ## 下载 Class Widgets {#downloading}
 您可通过点击此卡片下载 Class Widgets 的二进制文件：
 <iframe
-  src="https://classwidgets.rinlit.cn/vercard/"
+  src="https://cwce.hpdnya.com/vercard/"
   style={{
     height: '125px',
     width: '200px',

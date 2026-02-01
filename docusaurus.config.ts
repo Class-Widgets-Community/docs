@@ -12,7 +12,7 @@ const config = {
   themes: ['@docusaurus/theme-mermaid'],
 
   // Production URL of the site
-  url: 'https://cw-docs.rinlit.cn',
+  url: 'https://docs.cwce.hpdnya.com',
   baseUrl: '/',
 
   // GitHub pages deployment config
@@ -36,7 +36,7 @@ const config = {
         docs: {
           routeBasePath: '/', // Serve docs at the site's root
           sidebarPath: './sidebars.ts', // Path to your sidebar config
-          editUrl: 'https://github.com/Class-Widgets/Docs/tree/main/', // URL for editing the docs
+          editUrl: 'https://github.com/Class-Widgets-Community/Docs/tree/main/', // URL for editing the docs
         },
         theme: {
           customCss: './src/css/custom.css', // Path to your custom CSS
@@ -97,11 +97,11 @@ const config = {
               },
             ],
         },{
-          href: 'https://classwidgets.rinlit.cn',
+          href: 'https://cwce.hpdnya.com',
           label: '官网',
           position: 'right',
         },{
-          href: 'https://github.com/Class-Widgets',
+          href: 'https://github.com/Class-Widgets-Community',
           label: 'GitHub', // GitHub link
           position: 'right', // Right side of the navbar
         },
@@ -141,12 +141,12 @@ const config = {
           items: [
             {
               label: 'GitHub', // GitHub link
-              href: 'https://github.com/Class-Widgets', // Docusaurus GitHub link
+              href: 'https://github.com/Class-Widgets-Community', // Docusaurus GitHub link
             },
           ],
         },
       ],
-      copyright: IS_PREVIEW?`Preview for <a href="https://github.com/Class-Widgets/Docs/pull/${PR_NUMBER}">PR-${PR_NUMBER}</a>`:`Copyright © ${new Date().getFullYear()} Class Widgets.`,
+      copyright: IS_PREVIEW?`Preview for <a href="https://github.com/Class-Widgets-Community/Docs/pull/${PR_NUMBER}">PR-${PR_NUMBER}</a>`:`Copyright © ${new Date().getFullYear()} Class Widgets.`,
     },
 
     // Code syntax highlighting configuration

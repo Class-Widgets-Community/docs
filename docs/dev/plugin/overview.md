@@ -7,7 +7,7 @@
 ## 创建项目 {#create-project}
 
 您可以通过项目模板来快速构建一个可以运行的插件。  
-1. 前往[插件模板仓库](https://github.com/Class-Widgets/cw-plugin-template)中使用此模板创建您的插件仓库；  
+1. 前往[插件模板仓库](https://github.com/Class-Widgets-Community/cw-plugin-template)中使用此模板创建您的插件仓库；  
 
 ![image.png](/dev/plugin-overview-1.png)
 

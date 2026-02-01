@@ -21,7 +21,7 @@ title: 用户群聊规范
 ### 2. 提问/求助方式 {#asking}
     提问前，请先在这些地方力所能及地查找您提出的问题：
     - [Class Widgets 使用文档](/instruction/)
-    - [GitHub Issues](https://github.com/Class-Widgets/Class-Widgets/issues)
+    - [GitHub Issues](https://github.com/Class-Widgets-Community/Class-Widgets-1-Community-Edition/issues)
     - 搜索引擎（必应、百度、谷歌等）
 
     :::tip

@@ -16,8 +16,8 @@ description: 这是开发者文档的首页
 
 ⬇️ 详细了解 Class Widgets
 
-> GitHub: https://github.com/RinLit-233-shiroko/Class-Widgets\
-> Release 发布页：https://github.com/RinLit-233-shiroko/Class-Widgets/releases\
+> GitHub: https://github.com/Class-Widgets-Community/Class-Widgets-1-Community-Edition\
+> Release 发布页：https://github.com/Class-Widgets-Community/Class-Widgets-1-Community-Edition/releases\
 > 哔哩哔哩：https://www.bilibili.com/video/BV1xwW9eyEGu/
 
 # 📃 贡献者

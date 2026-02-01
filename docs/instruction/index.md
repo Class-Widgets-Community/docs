@@ -13,7 +13,7 @@ sidebar_position: 1
 ## 🔗 相关链接 {#links}
 [Class Widgets 官网](/)  
 [Class Widgets 开发文档](/dev/)  
-[GitHub 页面](https://github.com/Class-Widgets)  
+[GitHub 页面](https://github.com/Class-Widgets-Community)  
 [QQ群](https://qun.qq.com/universal-share/share?ac=1&authKey=L5dC%2B02XrjoB5ArYYGFBip7aGqTdreXdEoAb1X5%2BtQJUzwCjYd97t98xGBdsYohR&busi_data=eyJncm91cENvZGUiOiI2OTg1OTk4OTgiLCJ0b2tlbiI6InFaeGdlbnpoOHM1WHllMEp0SUNsUnZxTmdsM280K3FJRmdHbm1UNEFEUGplQk9YdUs2bXFEeWRSaGUvQUJLK2ciLCJ1aW4iOiIxOTg1NDA5NzExIn0=&data=1EBWxjW-zxlIdsZbE--bdpkjBQBz8UG_SHTt8j325Z3iawQVQKMthE6TXv-xA_VVGpTIZDMPqzpIQRfsUP4cVg&svctype=4&tempid=h5_group_info)  
 <!-- 群聊规范
 
@@ -23,6 +23,6 @@ sidebar_position: 1
 如何把小组件缩小？
 怎么快速设置调休日和换课？ -->
 ## ⬇️ 详细了解 Class Widgets {#details}
-GitHub: https://github.com/Class-Widgets/Class-Widgets  
-Release 发布页：https://github.com/Class-Widgets/Class-Widgets/releases  
+GitHub: https://github.com/Class-Widgets-Community/Class-Widgets-1-Community-Edition  
+Release 发布页：https://github.com/Class-Widgets-Community/Class-Widgets-1-Community-Edition/releases  
 哔哩哔哩：https://www.bilibili.com/video/BV1xwW9eyEGu/  

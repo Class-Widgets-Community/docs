@@ -8,7 +8,7 @@ export default function Home(): ReactNode {
 
   useEffect(() => {
     if (process.env.NODE_ENV !== 'development' && !IS_PREVIEW) {
-      window.location.replace('https://classwidgets.rinlit.cn/');
+      window.location.replace('https://cwce.hpdnya.com/');
       setShouldRender(false);
     }
   }, []);
