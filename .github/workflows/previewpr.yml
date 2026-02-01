@@ -113,7 +113,7 @@ jobs:
           script: |
             const prNumber = context.payload.pull_request.number;
             const previewUrl = process.env.PREVIEW_URL;
-            let comment = `❤️感谢你的贡献，已经安排相关人员审核！\n🚀 预览部署完成！访问链接: ${previewUrl}\n⚠️Class Widgets 不为此预览内容负责！`;
+            let comment = `❤️感谢你的贡献，已经安排相关人员审核！\n🚀 预览部署完成！访问链接: ${previewUrl}\n⚠️Class Widgets Community Edition 不为此预览内容负责！`;
             
             if (process.env.ONLY_DOCS === 'false') {
               comment += '\n\n⚠️ 警告：检测到非文档目录的修改！';

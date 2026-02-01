@@ -1,8 +1,8 @@
-# Class Widgets 进阶设置
+# Class Widgets Community Edition 进阶设置
 
 ![cover](/instr/cover/adv.png)
 
-本章节将带领你如何设置 Class Widgets 中的进阶设置。
+本章节将带领你如何设置 Class Widgets Community Edition 中的进阶设置。
 
 ## 时差偏移
 

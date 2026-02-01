@@ -1,10 +1,10 @@
 # 开始编写您的第一个插件
 
-恭喜你来到这一步！现在我们足矣自己编写一个能在 Class Widgets 运行的插件了。
+恭喜你来到这一步！现在我们足矣自己编写一个能在 Class Widgets Community Edition 运行的插件了。
 
 ## 设置开发环境 {#setting-up-environment}
 
-详见[“配置 Class Widgets 开发环境”](../configuration)
+详见[“配置 Class Widgets Community Edition 开发环境”](../configuration)
 
 ## 创建项目 {#create-project}
 
@@ -28,7 +28,7 @@
 ```json
 
 {  
-    "name": "Class Widgets 插件模板",  
+    "name": "Class Widgets Community Edition 插件模板",  
     "description": "这里是简介，用简短的语言描述插件的功能。",  
     "version": "1.0.0",  
     "plugin_ver": 1,  
@@ -51,7 +51,7 @@
 | name                             | str  | 插件在插件广场/管理器中显示的名称，不具备唯一性。                                                                                                                                     |
 | description                      | str  | 插件的描述。                                                                                                                                                        |
 | version                          | str  | 插件的版本，例如：1.0.0。                                                                                                               |
-| plugin_ver  | int  | 插件面向的 Class Widgets 版本，若该版本不同于 Class Widgets 支持的插件版本，将会在“插件广场”弹出兼容性提示。您可以在 Class Widgets 的./config.ini中的Plugin->version中找到该值。 |
+| plugin_ver  | int  | 插件面向的 Class Widgets Community Edition 版本，若该版本不同于 Class Widgets Community Edition 支持的插件版本，将会在“插件广场”弹出兼容性提示。您可以在 Class Widgets Community Edition 的./config.ini中的Plugin->version中找到该值。 |
 | author                           | str  | 插件作者，通常可填写您的 GitHub 名称。在“插件广场”中点击其将会跳转至您的 GitHub 账户页面                                                                                                         |
 | settings                         | bool | 若您的插件有写设置页，请填写true，否则填写false。                                                                                                                                 |
 | url                              | str  | 插件的仓库地址，例如：https://github.com/{repo-owner}/{repo}                                                                             |
@@ -60,10 +60,10 @@
 
 ## 启动预制插件 {#run-example}
 
-若您将您的项目放置在 Class Widgets 的 plugins 文件夹，即可方便地调试插件。\
+若您将您的项目放置在 Class Widgets Community Edition 的 plugins 文件夹，即可方便地调试插件。\
 1在“设置”中启用您的插件；\
 ![](/dev/plugin-overview-2.png)]
-2重新启动 Class Widgets；\
+2重新启动 Class Widgets Community Edition；\
 3若在控制台中看到如下内容即代表插件成功加载。
 
 ```sh

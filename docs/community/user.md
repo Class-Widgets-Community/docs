@@ -6,7 +6,7 @@ title: 用户群聊规范
 ## 2025 第一版
 ## 1. 引入 {#intro}
 
-感谢您选择 Class Widgets，在本群您可和群友互相友好讨论共同话题。也可为 Class Widgets 提出意见和反馈问题。当然，为了保证良好的社区环境，在此群请遵循以下规则：
+感谢您选择 Class Widgets Community Edition，在本群您可和群友互相友好讨论共同话题。也可为 Class Widgets Community Edition 提出意见和反馈问题。当然，为了保证良好的社区环境，在此群请遵循以下规则：
 
 ## 2. 群规 {#rule}
 ### 1. 规则 {#chatting}
@@ -20,7 +20,7 @@ title: 用户群聊规范
     - 其他未提及的敏感/违规/违法的内容
 ### 2. 提问/求助方式 {#asking}
     提问前，请先在这些地方力所能及地查找您提出的问题：
-    - [Class Widgets 使用文档](/instruction/)
+    - [Class Widgets Community Edition 使用文档](/instruction/)
     - [GitHub Issues](https://github.com/Class-Widgets-Community/Class-Widgets-1-Community-Edition/issues)
     - 搜索引擎（必应、百度、谷歌等）
 

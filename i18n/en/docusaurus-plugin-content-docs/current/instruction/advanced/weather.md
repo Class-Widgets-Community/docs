@@ -2,7 +2,7 @@
 
 ![help_docu – 7.png](/instr/cover/adv/weather.png)
 
-本文将介绍 Class Widgets 中的“天气”设置，和如何获取第三方天气源的 Key。
+本文将介绍 Class Widgets Community Edition 中的“天气”设置，和如何获取第三方天气源的 Key。
 
 ### 介绍 {#introduction}
 

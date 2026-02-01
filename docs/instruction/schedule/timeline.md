@@ -1,14 +1,14 @@
 # 设置时间线
 
-本文将为您介绍如何在 Class Widgets 中设置时间线  
+本文将为您介绍如何在 Class Widgets Community Edition 中设置时间线  
 
 :::warning
-本篇教程仅适用于 v1.1.7 及以后版本，若您还在使用旧版 Class Widgets，请回到[“安装 Class Widgets”](../install)以升级您的软件。  
+本篇教程仅适用于 v1.1.7 及以后版本，若您还在使用旧版 Class Widgets Community Edition，请回到[“安装 Class Widgets Community Edition”](../install)以升级您的软件。  
 :::
 
 ## 介绍 {#introduction}
 
-时间线规定了在一天中各个节点和活动时长，如课程、课间等。Class Widgets 将根据时间线及当前时间显示课程表中对应的课程。  
+时间线规定了在一天中各个节点和活动时长，如课程、课间等。Class Widgets Community Edition 将根据时间线及当前时间显示课程表中对应的课程。  
 
 ![Image 12.png](/instr/sche/timeline-1.png)
 

@@ -1,10 +1,10 @@
 {
   "title": {
-    "message": "Class Widgets",
+    "message": "Class Widgets Community Edition",
     "description": "The title in the navbar"
   },
   "logo.alt": {
-    "message": "Class Widgets Logo",
+    "message": "Class Widgets Community Edition Logo",
     "description": "The alt text of navbar logo"
   },
   "item.label.使用说明": {

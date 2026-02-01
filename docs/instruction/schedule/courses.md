@@ -1,6 +1,6 @@
 # 设置课程表
 
-本文将为您介绍如何在 Class Widgets 中设置时间线  
+本文将为您介绍如何在 Class Widgets Community Edition 中设置时间线  
 在您按照要求设置完时间线后，即可观看本次教程  
 ## 介绍 {#introduction}
 
@@ -14,4 +14,4 @@
 您可以使用下面的操作按钮和设置项对课程表进行添加操作。或使用“快速添加课程”功能快速配置课程。  
 ## 调休与换课 {#adjustment}
 
-Class Widgets 支持在这种特殊情况下切换当日课程和调整课程。关于此部分内容请参考[“调休与换课”](./adjustment)。
+Class Widgets Community Edition 支持在这种特殊情况下切换当日课程和调整课程。关于此部分内容请参考[“调休与换课”](./adjustment)。

@@ -5,8 +5,8 @@ import { IS_PREVIEW , PR_NUMBER } from "./PREVIEW";
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'Class Widgets Docs',
-  tagline: 'Class Widgets 文档',
+  title: 'Class Widgets Community Edition Docs',
+  tagline: 'Class Widgets Community Edition 文档',
   favicon: 'favicon.ico',
 
   themes: ['@docusaurus/theme-mermaid'],
@@ -56,9 +56,9 @@ const config = {
 
     // Navbar configuration
     navbar: {
-      title: 'Class Widgets',
+      title: 'Class Widgets Community Edition',
       logo: {
-        alt: 'Class Widgets Logo',
+        alt: 'Class Widgets Community Edition Logo',
         src: 'favicon.ico', // Logo image path
       },
       items: [
@@ -146,7 +146,7 @@ const config = {
           ],
         },
       ],
-      copyright: IS_PREVIEW?`Preview for <a href="https://github.com/Class-Widgets-Community/Docs/pull/${PR_NUMBER}">PR-${PR_NUMBER}</a>`:`Copyright © ${new Date().getFullYear()} Class Widgets.`,
+      copyright: IS_PREVIEW?`Preview for <a href="https://github.com/Class-Widgets-Community/Docs/pull/${PR_NUMBER}">PR-${PR_NUMBER}</a>`:`Copyright © ${new Date().getFullYear()} Class Widgets Community Edition.`,
     },
 
     // Code syntax highlighting configuration

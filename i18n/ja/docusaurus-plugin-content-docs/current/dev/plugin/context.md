@@ -20,7 +20,7 @@ class Plugin(PluginBase):  # 定义插件类
 
 ```
 
-在 Class Widgets 加载上述内容时，将会在终端输出 Class Widgets 获取的天气信息。\
+在 Class Widgets Community Edition 加载上述内容时，将会在终端输出 Class Widgets Community Edition 获取的天气信息。\
 如：当前天气：多云
 
 ### 插件接口 {#detail}
@@ -38,7 +38,7 @@ class Plugin(PluginBase):  # 定义插件类
 
 #### 获取天气状况和通知内容 {#get-weather-and-notification}
 
-- Weather (str)：天气状况，Class Widgets 将会把自身获取到的天气情况返回到接口。
+- Weather (str)：天气状况，Class Widgets Community Edition 将会把自身获取到的天气情况返回到接口。
 - Temp (int)：当前温度，同上。
 - Notification (dict)：检测到的通知内容。通常于
 

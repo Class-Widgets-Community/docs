@@ -1,19 +1,19 @@
-# 了解 Class Widgets
+# 了解 Class Widgets Community Edition
 
-本文档将为您介绍 Class Widgets 的界面和基本操作。  
+本文档将为您介绍 Class Widgets Community Edition 的界面和基本操作。  
 ## 小组件（主界面）{#widgets}
 
 ![widget.png](/about/widget.png)
 
-启动 Class Widgets 后，您将看到小组件会从屏幕顶部飞入。小组件将会显示设置好的课程表及当前日程。  
-若需要暂时隐藏 Class Widgets，单击无功能的小组件后小组件将会收起并露出底部。若想再次显示，仅需点击小组件底部。  
-若想完全隐藏 Class Widgets，请右键[托盘菜单](#tray)并点击“显示/隐藏主界面”即可，若想恢复，再次点击该按钮即可。
+启动 Class Widgets Community Edition 后，您将看到小组件会从屏幕顶部飞入。小组件将会显示设置好的课程表及当前日程。  
+若需要暂时隐藏 Class Widgets Community Edition，单击无功能的小组件后小组件将会收起并露出底部。若想再次显示，仅需点击小组件底部。  
+若想完全隐藏 Class Widgets Community Edition，请右键[托盘菜单](#tray)并点击“显示/隐藏主界面”即可，若想恢复，再次点击该按钮即可。
 小组件也支持自定义，详见[“自定义”](#customize)
 ## 托盘菜单 {#tray}
 
 ![tray.png](/about/tray.png)
 
-Class Widgets 启动后会在系统托盘区创建托盘图标，右键即可展开托盘菜单。若您未能看到托盘图标，请点击左侧的展开按钮。  
+Class Widgets Community Edition 启动后会在系统托盘区创建托盘图标，右键即可展开托盘菜单。若您未能看到托盘图标，请点击左侧的展开按钮。  
 单击托盘图标，可快捷地让顶部的小组件隐藏；  
 同时，在托盘菜单中，您可以访问软件的各个功能。  
 ## 自定义 {#customize}

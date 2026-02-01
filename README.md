@@ -1,5 +1,5 @@
-# Class Widgets Docs
-Class Widgets 的文档
+# Class Widgets Community Edition Docs
+Class Widgets Community Edition 的文档
 
 This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
 

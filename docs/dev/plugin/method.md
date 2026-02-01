@@ -40,7 +40,7 @@ class Plugin(PluginBase):  # 定义插件类
 
 ```
 
-这条语句用于向 Class Widgets 注册您的小组件。  
+这条语句用于向 Class Widgets Community Edition 注册您的小组件。  
 #### 获取小组件（get_widget） {#get_widget}
 
 `self.method.get_widget(widget_code=str)`  
@@ -124,7 +124,7 @@ self.method.send_notification(
 
 ```
 
-您可以通过此方法来使 Class Widgets 发送自定义的通知  
+您可以通过此方法来使 Class Widgets Community Edition 发送自定义的通知  
 
 | 键（Key） | 内容 |
 | --- | --- |
